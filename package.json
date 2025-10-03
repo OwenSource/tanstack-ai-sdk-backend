@@ -6,6 +6,10 @@
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
+    "@elysiajs/cors": "^1.4.0",
+    "@elysiajs/swagger": "^1.3.1",
+    "@openrouter/ai-sdk-provider": "^1.2.0",
+    "ai": "^5.0.60",
     "elysia": "latest"
   },
   "devDependencies": {
